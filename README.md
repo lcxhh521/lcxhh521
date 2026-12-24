@@ -49,13 +49,15 @@
 
 | Project | What it does | Stars |
 | --- | --- | --- |
+| [`EasySwitch`](https://github.com/lcxhh521/EasySwitch) | Bring providers from anywhere into the coding agent you already use, without replacing its native gateway. macOS demo. | ![](https://img.shields.io/github/stars/lcxhh521/EasySwitch?style=flat-square&logo=github&label=&color=E8A33D) |
 | [`openclaw-wsl-toolkit`](https://github.com/lcxhh521/openclaw-wsl-toolkit) | OpenClaw Windows/WSL toolkit for reliable setup, monitoring, Telegram, optional skills, and scheduled automation modules. | ![](https://img.shields.io/github/stars/lcxhh521/openclaw-wsl-toolkit?style=flat-square&logo=github&label=&color=E8A33D) |
+| [`ARTEX`](https://github.com/lcxhh521/ARTEX) | Community continuation of Autumn-27/ARTEX. Self-hosted, model-agnostic, evidence-backed security testing. AGPL-3.0. | ![](https://img.shields.io/github/stars/lcxhh521/ARTEX?style=flat-square&logo=github&label=&color=E8A33D) |
 
 ### 🤝 Contributing to
 
 | Project | Where | Summary |
 | --- | --- | --- |
-| [`opencodex`](https://github.com/lidge-jun/opencodex) | ChatGPT desktop integration, usage throughput, web-search loop fixes — [my pull requests](https://github.com/lidge-jun/opencodex/pulls?q=is%3Apr+author%3Alcxhh521) | Added [output-throughput metrics](https://github.com/lidge-jun/opencodex/commit/9d3e6e252a362dd01e756bb48b3af3a75225bf4d) and [opt-in custom-provider context-window inference](https://github.com/lidge-jun/opencodex/pull/7024); fixed [web-search answer loops](https://github.com/lidge-jun/opencodex/commit/a85a43755ae164a324afa7ebd05b9f6e612baa86), [ChatGPT Desktop launcher safety and SOCKS5 TLS handshake timeouts](https://github.com/lidge-jun/opencodex/pull/7065).<br>Contributions merged directly or carried upstream with attribution. |
+| [`opencodex`](https://github.com/lidge-jun/opencodex) | ChatGPT desktop integration, usage throughput, web-search loop fixes — [my pull requests](https://github.com/lidge-jun/opencodex/pulls?q=is%3Apr+author%3Alcxhh521) | Added [output-throughput metrics](https://github.com/lidge-jun/opencodex/commit/9d3e6e252a362dd01e756bb48b3af3a75225bf4d) and [opt-in custom-provider context-window inference](https://github.com/lidge-jun/opencodex/pull/7024); fixed [web-search answer loops](https://github.com/lidge-jun/opencodex/commit/a85a43755ae164a324afa7ebd05b9f6e612baa86), [ChatGPT Desktop launcher safety and SOCKS5 TLS handshake timeouts](https://github.com/lidge-jun/opencodex/pull/7065).<br>Contributions merged directly or carried upstream with attribution. The fork tracks upstream dev; recent merged work includes the usage filter-index split ([#9651](https://github.com/lidge-jun/opencodex/pull/9651)). |
 
 </div>
 
